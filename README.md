@@ -1,5 +1,14 @@
 # AFTERIMAGE // VANCOUVER
 
+## Where AFTERIMAGE lives now · December 2026
+
+**This repository remains the atlas implementation and data source.** The central creative engineering hub is [suzyeastonca](https://github.com/suzyeaston/suzyeastonca), but AFTERIMAGE has not been imported into its source tree.
+
+- [Enter AFTERIMAGE on suzyeaston.ca](https://www.suzyeaston.ca/afterimage/) or [open the standalone atlas](https://suzyeaston.github.io/afterimage-vancouver/).
+- Atlas application, datasets, source refreshes and GitHub Pages changes belong here. The [WordPress bridge](https://github.com/suzyeaston/suzyeastonca/blob/main/page-afterimage.php) and website navigation belong in the hub.
+- The hub embeds the separately hosted application; the restricted cross-origin height handshake is part of that integration. Merging a hub change does not publish atlas data, and merging an atlas change does not deploy WordPress.
+- See the [central project registry](https://github.com/suzyeaston/suzyeastonca/blob/main/projects.json) and [architecture decision](https://github.com/suzyeaston/suzyeastonca/blob/main/docs/architecture/monorepo.md). A future source cutover would require a reviewed migration, including data provenance, privacy and independent deployment checks.
+
 ## CITY FUTURES / Civic Weather System (experimental)
 
 This is the next layer beyond employer discovery: **the forces affecting creative life, the public decisions behind them, and the opportunities to participate**. It complements [BC AI Compass](https://bc-aicompass.ca/) rather than copying its directory work.
@@ -40,7 +49,9 @@ python3 -m http.server 8787
 # Open http://localhost:8787
 ```
 
-**Create the public repository** (GitHub CLI required, no secret token in this repo):
+**Historical repository bootstrap** (GitHub CLI required, no secret token in this repo):
+
+This repository is already created. The original repository-creation script is retained for historical recovery, not normal development.
 
 ```bash
 brew install gh       # if not already installed
