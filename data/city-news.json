@@ -10,6 +10,19 @@
   ],
   "items": [
     {
+      "id": "rss-66e7e516f0c8516806",
+      "title": "Vancouver city council defers vote on 10.5% tax increase",
+      "publisher": "Global BC",
+      "publisher_kind": "independent-newsroom",
+      "published_on": "2026-12-16",
+      "url": "https://globalnews.ca/news/12194962/vancouver-city-council-defer-tax-increase/",
+      "issue_ids": [
+        "council"
+      ],
+      "location_scope": "citywide news subject; NOT a mapped geographic effect",
+      "origin": "rss-headline"
+    },
+    {
       "id": "rss-032b71d83154099f75",
       "title": "Landlords behind controversial Vancouver rooming house ordered to demolish Richmond rental",
       "publisher": "Global BC",
