@@ -1,6 +1,6 @@
 {
   "title": "AFTERIMAGE / LOCAL COVERAGE",
-  "observed_at": "2026-12-17",
+  "observed_at": "2026-12-18",
   "method": "Publisher RSS headlines only; deterministic literal issue tags; no article scraping, inferred geographic impact, political sentiment, causal claims or electoral forecasts.",
   "checked_sources": [
     "Global BC"
@@ -60,19 +60,6 @@
       ],
       "location_scope": "citywide news subject; NOT a mapped geographic effect",
       "origin": "rss-headline"
-    },
-    {
-      "id": "city-2026-inauguration",
-      "title": "Vancouver Mayor and Council officially sworn in today",
-      "publisher": "City of Vancouver",
-      "publisher_kind": "government-news-release",
-      "published_on": "2026-11-02",
-      "url": "https://vancouver.ca/news-calendar/vancouver-mayor-and-council-officially-sworn-in-today-nov-2026.aspx",
-      "issue_ids": [
-        "council"
-      ],
-      "location_scope": "citywide",
-      "origin": "curated"
     }
   ]
 }
