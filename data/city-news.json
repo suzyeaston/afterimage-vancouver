@@ -1,6 +1,6 @@
 {
   "title": "AFTERIMAGE / LOCAL COVERAGE",
-  "observed_at": "2026-12-19",
+  "observed_at": "2026-12-20",
   "method": "Publisher RSS headlines only; deterministic literal issue tags; no article scraping, inferred geographic impact, political sentiment, causal claims or electoral forecasts.",
   "checked_sources": [
     "Global BC"
@@ -9,6 +9,19 @@
     "City of Vancouver: HTTPError"
   ],
   "items": [
+    {
+      "id": "rss-57adda81453729d5a6",
+      "title": "Vancouver Whitecaps celebrate victory as mayor says we’re ‘going to save the Caps’",
+      "publisher": "Global BC",
+      "publisher_kind": "independent-newsroom",
+      "published_on": "2026-12-19",
+      "url": "https://globalnews.ca/news/12199527/vancouver-whitecaps-mls-victory-parade-live/",
+      "issue_ids": [
+        "council"
+      ],
+      "location_scope": "citywide news subject; NOT a mapped geographic effect",
+      "origin": "rss-headline"
+    },
     {
       "id": "rss-66e7e516f0c8516806",
       "title": "Vancouver city council defers vote on 10.5% tax increase",
