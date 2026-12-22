@@ -1,6 +1,6 @@
 {
   "title": "AFTERIMAGE / LOCAL COVERAGE",
-  "observed_at": "2026-12-21",
+  "observed_at": "2026-12-22",
   "method": "Publisher RSS headlines only; deterministic literal issue tags; no article scraping, inferred geographic impact, political sentiment, causal claims or electoral forecasts.",
   "checked_sources": [
     "Global BC"
@@ -55,19 +55,6 @@
       "publisher_kind": "independent-newsroom",
       "published_on": "2026-11-10",
       "url": "https://globalnews.ca/news/12143349/vancouvers-illegal-rental-houses-hong-kong-coffin-apartments/",
-      "issue_ids": [
-        "housing"
-      ],
-      "location_scope": "citywide news subject; NOT a mapped geographic effect",
-      "origin": "rss-headline"
-    },
-    {
-      "id": "rss-4f5db35b8b36f37fd3",
-      "title": "Vancouver landlords fined $90K after dividing home into 21 rooms for 17 tenants",
-      "publisher": "Global BC",
-      "publisher_kind": "independent-newsroom",
-      "published_on": "2026-11-06",
-      "url": "https://globalnews.ca/news/12138955/vancouver-landlords-fined-90k-dividing-home-21-rooms-17-tenants/",
       "issue_ids": [
         "housing"
       ],
