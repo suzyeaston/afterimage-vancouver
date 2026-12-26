@@ -1,6 +1,6 @@
 {
   "title": "AFTERIMAGE / LOCAL COVERAGE",
-  "observed_at": "2026-12-25",
+  "observed_at": "2026-12-26",
   "method": "Publisher RSS headlines only; deterministic literal issue tags; no article scraping, inferred geographic impact, political sentiment, causal claims or electoral forecasts.",
   "checked_sources": [
     "Global BC"
@@ -42,19 +42,6 @@
       "publisher_kind": "independent-newsroom",
       "published_on": "2026-12-10",
       "url": "https://globalnews.ca/news/12186521/vancouver-rooming-house-landlords-richmond-rental-demolition/",
-      "issue_ids": [
-        "housing"
-      ],
-      "location_scope": "citywide news subject; NOT a mapped geographic effect",
-      "origin": "rss-headline"
-    },
-    {
-      "id": "rss-e18b87d0ea5fe9ec16",
-      "title": "Vancouver’s illegal rental houses reminiscent of Hong Kong’s coffin apartments",
-      "publisher": "Global BC",
-      "publisher_kind": "independent-newsroom",
-      "published_on": "2026-11-10",
-      "url": "https://globalnews.ca/news/12143349/vancouvers-illegal-rental-houses-hong-kong-coffin-apartments/",
       "issue_ids": [
         "housing"
       ],
